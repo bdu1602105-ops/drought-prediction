@@ -1,0 +1,228 @@
+{
+  "best_model_name": "XGBoost",
+  "risk_labels": [
+    "No Drought",
+    "Moderate Drought",
+    "Severe Drought"
+  ],
+  "all_features": [
+    "Region",
+    "Agro_Ecological_Zone",
+    "Rainfall_mm",
+    "Max_Temp_C",
+    "Min_Temp_C",
+    "Humidity_pct",
+    "Evapotranspiration_mm",
+    "Soil_Moisture_pct",
+    "Mean_Temp_C",
+    "Temperature_Range_C",
+    "Rainfall_Anomaly_pct",
+    "SPI_3_Month"
+  ],
+  "categorical_features": [
+    "Region",
+    "Agro_Ecological_Zone"
+  ],
+  "numeric_features": [
+    "Rainfall_mm",
+    "Max_Temp_C",
+    "Min_Temp_C",
+    "Humidity_pct",
+    "Evapotranspiration_mm",
+    "Soil_Moisture_pct",
+    "Mean_Temp_C",
+    "Temperature_Range_C",
+    "Rainfall_Anomaly_pct",
+    "SPI_3_Month"
+  ],
+  "spi_reference": {
+    "rain_mean": 787.4781144781144,
+    "rain_std": 374.2629185064279,
+    "rain_median": 741.0
+  },
+  "categorical_options": {
+    "Region": [
+      "Afar",
+      "Amhara",
+      "Benishangul-Gumuz",
+      "Dire Dawa",
+      "Gambella",
+      "Oromia",
+      "SNNP",
+      "Sidama",
+      "Somali",
+      "Tigray"
+    ],
+    "Agro_Ecological_Zone": [
+      "Bereha",
+      "Dega",
+      "Kolla",
+      "Woina Dega"
+    ]
+  },
+  "zones_by_region": {
+    "Afar": [
+      "Bereha",
+      "Kolla"
+    ],
+    "Amhara": [
+      "Dega",
+      "Kolla",
+      "Woina Dega"
+    ],
+    "Benishangul-Gumuz": [
+      "Kolla",
+      "Woina Dega"
+    ],
+    "Dire Dawa": [
+      "Kolla"
+    ],
+    "Gambella": [
+      "Bereha",
+      "Kolla"
+    ],
+    "Oromia": [
+      "Dega",
+      "Kolla",
+      "Woina Dega"
+    ],
+    "SNNP": [
+      "Dega",
+      "Kolla",
+      "Woina Dega"
+    ],
+    "Sidama": [
+      "Woina Dega"
+    ],
+    "Somali": [
+      "Bereha",
+      "Woina Dega"
+    ],
+    "Tigray": [
+      "Bereha",
+      "Dega",
+      "Kolla",
+      "Woina Dega"
+    ]
+  },
+  "numeric_ranges": {
+    "Rainfall_mm": {
+      "min": 116.0,
+      "max": 2000.0,
+      "median": 741.0
+    },
+    "Max_Temp_C": {
+      "min": 14.7,
+      "max": 40.5,
+      "median": 24.1
+    },
+    "Min_Temp_C": {
+      "min": 3.6,
+      "max": 26.6,
+      "median": 12.8
+    },
+    "Humidity_pct": {
+      "min": 21.4,
+      "max": 92.0,
+      "median": 56.8
+    },
+    "Evapotranspiration_mm": {
+      "min": 4.26,
+      "max": 9.17,
+      "median": 6.07
+    },
+    "Soil_Moisture_pct": {
+      "min": 6.29,
+      "max": 45.0,
+      "median": 39.49
+    }
+  },
+  "actions_by_risk": {
+    "Moderate Drought": "Some drought is coming. Plant crops that need less water and ripen early. Cover the soil with straw or mulch to keep it moist. Save rain water and use it carefully. Check your fields every week.",
+    "No Drought": "Conditions are good. Plant on time and look after your crops as usual. Keep checking the rain and soil moisture, and save some water in case dry days come.",
+    "Severe Drought": "Serious drought. Plant only crops that survive dry weather and avoid crops that need a lot of water. Store water and animal feed now. Move animals early before they get weak. Ask your local agriculture office for seed, food or livestock support."
+  },
+  "crops_by_risk": {
+    "Moderate Drought": "Cowpea, Mung bean, Pearl millet",
+    "No Drought": "Chickpea, Faba bean, Teff",
+    "Severe Drought": "Cowpea, Mung bean, Pearl millet"
+  },
+  "crops_by_zone_risk": {
+    "Bereha|Moderate Drought": "Cowpea, Mung bean, Pearl millet",
+    "Bereha|No Drought": "Cowpea, Sorghum, Pearl millet",
+    "Bereha|Severe Drought": "Cowpea, Mung bean, Pearl millet",
+    "Dega|Moderate Drought": "Barley, Linseed, Field pea",
+    "Dega|No Drought": "Faba bean, Field pea, Barley",
+    "Kolla|Moderate Drought": "Mung bean, Cowpea, Sorghum",
+    "Kolla|No Drought": "Haricot bean, Groundnut, Sorghum",
+    "Kolla|Severe Drought": "Mung bean, Cowpea, Sorghum",
+    "Woina Dega|Moderate Drought": "Chickpea, Lentil, Field pea",
+    "Woina Dega|No Drought": "Chickpea, Faba bean, Teff"
+  },
+  "metrics": [
+    {
+      "Model": "XGBoost",
+      "CV Macro F1": 0.9962,
+      "Accuracy": 1.0,
+      "Balanced Accuracy": 1.0,
+      "Macro Precision": 1.0,
+      "Macro Recall": 1.0,
+      "Macro F1": 1.0
+    },
+    {
+      "Model": "Decision Tree",
+      "CV Macro F1": 0.9922,
+      "Accuracy": 1.0,
+      "Balanced Accuracy": 1.0,
+      "Macro Precision": 1.0,
+      "Macro Recall": 1.0,
+      "Macro F1": 1.0
+    },
+    {
+      "Model": "Random Forest",
+      "CV Macro F1": 0.9922,
+      "Accuracy": 1.0,
+      "Balanced Accuracy": 1.0,
+      "Macro Precision": 1.0,
+      "Macro Recall": 1.0,
+      "Macro F1": 1.0
+    }
+  ],
+  "baseline_rainfall_only": {
+    "CV Macro F1": 0.9922,
+    "Accuracy": 1.0,
+    "Macro F1": 1.0
+  },
+  "unseen_location_check": [
+    {
+      "Model": "Decision Tree",
+      "Fold 1": 1.0,
+      "Fold 2": 1.0,
+      "Fold 3": 1.0,
+      "Fold 4": 1.0,
+      "Fold 5": 0.9808,
+      "Mean Macro F1": 0.9962,
+      "Lowest Fold": 0.9808
+    },
+    {
+      "Model": "Random Forest",
+      "Fold 1": 1.0,
+      "Fold 2": 1.0,
+      "Fold 3": 1.0,
+      "Fold 4": 1.0,
+      "Fold 5": 0.9808,
+      "Mean Macro F1": 0.9962,
+      "Lowest Fold": 0.9808
+    },
+    {
+      "Model": "XGBoost",
+      "Fold 1": 1.0,
+      "Fold 2": 1.0,
+      "Fold 3": 1.0,
+      "Fold 4": 1.0,
+      "Fold 5": 0.9935,
+      "Mean Macro F1": 0.9987,
+      "Lowest Fold": 0.9935
+    }
+  ]
+}
